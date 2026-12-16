@@ -1,13 +1,13 @@
 cask "mac-duo" do
-  version "1.0.0"
+  version "1.1.0"
 
   on_arm do
-    sha256 "bd203aa5e19e9d875e3b3a2b2ab405fb82337e7fdc125fd194bd404bf4148905"
+    sha256 "043798917c54e5ec623c236dce46e78fb77e8286441ae7ba3d1be075c821fb63"
 
     url "https://github.com/conceptmates/mac-duo/releases/download/v#{version}/Mac-Duo-arm64.zip"
   end
   on_intel do
-    sha256 "1cac0d7bf245407d5e60c1ac0c3d5940ca7d5ef6f2b9ced3574c70504935a085"
+    sha256 "3ee87b569d109edc46b8e22c9ec546a4e2cd656f90c601c1f2d836e238935107"
 
     url "https://github.com/conceptmates/mac-duo/releases/download/v#{version}/Mac-Duo-universal.zip"
   end

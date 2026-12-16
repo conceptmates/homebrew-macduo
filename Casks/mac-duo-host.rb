@@ -1,13 +1,13 @@
 cask "mac-duo-host" do
-  version "1.0.0"
+  version "1.1.0"
 
   on_arm do
-    sha256 "0b1fc34189c5a4d069018f488cfd7550c15f77464d9f8dbae71f32ac0a9a211b"
+    sha256 "141d8f5ba0633af18baf1e15429d5aa6fcea8e5ad818655e3ac539d8a0a2fd8c"
 
     url "https://github.com/conceptmates/mac-duo/releases/download/v#{version}/Mac-Duo-Host-arm64.zip"
   end
   on_intel do
-    sha256 "8d3154960e80f6ce9bfa8b116607743cc6a9ebe43d080c21111bfca7ed4bea7b"
+    sha256 "3360619fbba4fec4f608c5e8aa91e989284d59333db9c4698bb450ff7cac64c6"
 
     url "https://github.com/conceptmates/mac-duo/releases/download/v#{version}/Mac-Duo-Host-universal.zip"
   end
